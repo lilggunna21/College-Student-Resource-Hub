@@ -1,0 +1,29 @@
+FINAL PROJECT SUBMISSION CHECKLIST
+
+WEBSITE
+[ ] Open index.html locally and test all six pages.
+[ ] Confirm the img folder and styles.css upload with the HTML files.
+[ ] Test navigation, buttons, contact form behavior, and mobile layout.
+[ ] Validate each HTML page at https://validator.w3.org/nu/
+[ ] Validate CSS at https://jigsaw.w3.org/css-validator/
+[ ] Run WAVE on each published page: https://wave.webaim.org/
+[ ] Run WebFX Readable on representative page text: https://www.webfx.com/tools/read-able/
+[ ] Run PageSpeed Insights on the published homepage and record the scores:
+    https://pagespeed.web.dev/
+[ ] Ask 2–3 real people to complete the usability tasks in the documentation.
+[ ] Fix issues identified by the validators, tools, and participants.
+[ ] Upload all website files to the assigned WebDAV folder.
+[ ] Confirm the public URL opens and every page/image works.
+
+D2L DROPBOX
+[ ] FINAL_PROJECT_DOCUMENTATION.docx
+[ ] ZIP archive of the website source code
+
+D2L DISCUSSION
+[ ] Record a presentation using PRESENTATION_SCRIPT.docx (under 10 minutes).
+[ ] Upload video to an approved hosting service (YouTube or Office 365 OneDrive).
+[ ] Post the video link and published studentweb.mga.edu website link in the Presentation Thread.
+
+IMPORTANT
+Do not report tool scores or usability findings until you have run the tools and asked participants.
+The current documentation clearly marks those results as pending so that no test data is invented.
